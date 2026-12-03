@@ -4,7 +4,7 @@ from selenium.webdriver.chromium.remote_connection import ChromiumRemoteConnecti
 from selenium.webdriver.common.by import By
 from bs4 import BeautifulSoup
 
-AUTH = 'brd-customer-hl_cc3156fb-zone-ai_scraping:xo9ims9fja8i'
+AUTH = ''
 SBR_WEBDRIVER = f'https://{AUTH}@brd.superproxy.io:9515'
 
 def scrape_website(website):
